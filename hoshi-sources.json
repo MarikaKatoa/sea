@@ -1,0 +1,131 @@
+{
+  "type": "hoshi-sources",
+  "version": 1,
+  "name": "Hoshi sources",
+  "sources": [
+    {
+      "id": "anigato",
+      "name": "AniGato",
+      "watchUrl": "https://anigato.lol/api/watch/{anilistId}/{dub}/{episode}",
+      "headers": {
+        "Referer": "https://anigato.lol/"
+      }
+    },
+    {
+      "id": "anilast",
+      "name": "AniLast",
+      "watchUrl": "https://anilast.xyz/api/anime/stream/{anilistId}/{episode}?anilistId={anilistId}&lang={dub}",
+      "headers": {
+        "Referer": "https://anilast.xyz/"
+      }
+    },
+    {
+      "id": "animetsu",
+      "name": "Animetsu",
+      "watchUrl": "https://api.animetsu.site/watch/anikoto/{anilistId}/{dub}/anikoto-{episode}"
+    },
+    {
+      "id": "animegg",
+      "name": "ANIMEGG",
+      "reader": "html-site",
+      "searchUrl": "https://www.animegg.org/search/?q={query}",
+      "watchUrl": "https://www.animegg.org",
+      "mediaHosts": [
+        "vidcache.net"
+      ]
+    },
+    {
+      "id": "animex",
+      "name": "AnimeX",
+      "reader": "page-api",
+      "watchUrl": "https://animex.one",
+      "apiUrl": "https://pp.animex.one/rest/api",
+      "servers": {
+        "sub": [
+          "nero",
+          "yuki",
+          "sora"
+        ],
+        "dub": [
+          "yuki",
+          "sora",
+          "nero"
+        ]
+      }
+    },
+    {
+      "id": "animepapa",
+      "name": "AnimePapa",
+      "reader": "session-api",
+      "watchUrl": "https://animepapa.cyou"
+    },
+    {
+      "id": "reanime",
+      "name": "Re:Anime",
+      "watchUrl": "https://reanime.cz/api/flix/{anilistId}/{episode}",
+      "headers": {
+        "Referer": "https://reanime.cz/"
+      },
+      "player": "embedded",
+      "embedDubQuery": "a=1"
+    },
+    {
+      "id": "megaplay",
+      "name": "MegaPlay",
+      "reader": "embed",
+      "watchUrl": "https://megaplay.buzz/stream/ani/{anilistId}/{episode}/{dub}",
+      "headers": {
+        "Referer": "https://megaplay.buzz/"
+      },
+      "noSandbox": true
+    },
+    {
+      "id": "aniembed",
+      "name": "AniEmbed",
+      "reader": "embed",
+      "watchUrl": "https://aniembed.se/e/{anilistId}/{episode}?lang={dub}"
+    },
+    {
+      "id": "anipm",
+      "name": "ani.pm",
+      "reader": "embed",
+      "watchUrl": "https://ani.pm/embed/ani/{anilistId}/{episode}/{dub}",
+      "noSandbox": true
+    },
+    {
+      "id": "yumezone",
+      "name": "YumeZone",
+      "reader": "embed",
+      "watchUrl": "https://yumezone.live/watch/{anilistId}?ep={episode}"
+    },
+    {
+      "id": "anikoto",
+      "name": "AniKoto",
+      "reader": "ajax-site",
+      "searchUrl": "https://anikototv.bz/ajax/anime/search?keyword={query}",
+      "watchUrl": "https://anikototv.bz"
+    },
+    {
+      "id": "aniwave",
+      "name": "AniWave",
+      "reader": "ajax-site",
+      "searchUrl": "https://aniwave.gr/ajax/anime/search?keyword={query}",
+      "watchUrl": "https://aniwave.gr"
+    },
+    {
+      "id": "nomorflix",
+      "name": "NomorFlix",
+      "reader": "embed",
+      "watchUrl": "https://streamstart.cfd/embed/?type=a&id=a-api-{anilistId}&ep=a-api-{anilistId}-s1e{episode}&dub={dub01}",
+      "headers": {
+        "Referer": "https://nomorflix.cc/"
+      }
+    },
+    {
+      "id": "vidnest",
+      "name": "VidNest",
+      "reader": "embed",
+      "watchUrl": "https://vidnest.fun/anime/{anilistId}/{episode}/{dub}"
+    }
+  ]
+}
